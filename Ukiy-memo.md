@@ -3,5 +3,5 @@
 
 ### You may change db scheme
 if you remove indexs
-db.collection.dropIndex({name: 1})
+`db.collection.dropIndex({name: 1})`
 You need this when you set unique indexs
